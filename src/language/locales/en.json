@@ -1,0 +1,18 @@
+{
+  "translation": {
+    "title": "Additional services",
+    "add": "Add",
+    "added": "Added",
+    "total": "Summary",
+    "totalSum": "Total",
+    "order": "Place order",
+    "services": {
+      "seat": "Seat selection",
+      "baggage": "Baggage +20 kg",
+      "food": "On-board meals",
+      "fast": "Fast track"
+    },
+    "alert": "You have placed an order for the amount",
+    "empty": "Nothing selected"
+  }
+}
